@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/auth/signup
+Content-Type: application/json
+
+{
+  "username": "test@example.com",
+  "password": "1234",
+  "fullName": "Test User"
+}
